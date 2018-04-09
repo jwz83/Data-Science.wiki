@@ -19,5 +19,10 @@ https://blog.udacity.com/2014/11/data-science-job-skills.html
 https://blog.udacity.com/wp-content/uploads/2018/01/Data-Career-Skills-Checklist.pdf
 
 
+https://eu.udacity.com/course/intro-to-computer-science--cs101
+https://eu.udacity.com/course/programming-foundations-with-python--ud036
+Programming Foundations with Python Learn Object-Oriented Programming
+
+
 
 
