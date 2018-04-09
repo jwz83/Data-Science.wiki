@@ -20,9 +20,14 @@ https://blog.udacity.com/wp-content/uploads/2018/01/Data-Career-Skills-Checklist
 
 
 https://eu.udacity.com/course/intro-to-computer-science--cs101
+Intro to Computer Science
+Build a Search Engine & a Social Network
+
 https://eu.udacity.com/course/programming-foundations-with-python--ud036
 Programming Foundations with Python Learn Object-Oriented Programming
 
 
 
+
+	
 
